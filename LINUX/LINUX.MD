@@ -1054,6 +1054,41 @@ lsof - root (lists open files for the root user)
 ```   
 
 
+``` bash
+ls -ltr 
+(displays files in long format, sorted by modification time in reverse order)
+```
+
+## hardlink and softlink 
+> Hard Link: 
+
+> A hard link is an additional directory entry that points to the same inode as the original file. Both names reference the same underlying file data.
+
+> If the original file is deleted, the hard link still retains access to the file's data.
+
+```bash 
+ln /path/to/original/file /path/to/hardlink
+```
+
+
+> Soft Link: A soft link is a special file that contains the pathname of another file or directory. When accessed, Linux follows that path to reach the target.
+
+> If original file is deleted, the soft link becomes broken and points to a non-existent file.
+
+```bash
+ln -s /path/to/original/file /path/to/link
+ln -s /home/yp/notes.txt /home/yp/Desktop/notes_link.txt
+```
+
+
+
+
+
+
+
+
+
+
 # Networking Commands 
 
 # nslookup
