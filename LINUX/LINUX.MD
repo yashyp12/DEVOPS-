@@ -1053,21 +1053,41 @@ lsof (lists open files and the processes that have them open)
 lsof - root (lists open files for the root user)
 ```   
 
-
 ``` bash
 ls -ltr 
 (displays files in long format, sorted by modification time in reverse order)
+/.
 ```
+
+
+```bash
+cut -c 1-2 companies.txt
+(extracts the first two characters from each line in companies.txt)
+```
+
+```bash
+tee (reads from standard input and writes to both standard output and one or more files)
+```
+```bash
+sort (sorts lines of text in ascending order)
+diff (compares two files line by line and displays the differences)
+diff file1.txt file2.txt (compares file1.txt and file2.txt and shows the differences)
+```
+
+
+
+
 
 ## hardlink and softlink 
 > Hard Link: 
 
-> A hard link is an additional directory entry that points to the same inode as the original file. Both names reference the same underlying file data.
+> A hard link is an additional directory entry that points to the same inode as the original file. Both names reference the same underlying file data.  
 
 > If the original file is deleted, the hard link still retains access to the file's data.
 
 ```bash 
 ln /path/to/original/file /path/to/hardlink
+ln /home/yp/notes.txt /home/yp/Desktop/notes_hardlink.txt
 ```
 
 
