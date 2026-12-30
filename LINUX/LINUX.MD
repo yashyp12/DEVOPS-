@@ -1074,6 +1074,11 @@ diff (compares two files line by line and displays the differences)
 diff file1.txt file2.txt (compares file1.txt and file2.txt and shows the differences)
 ```
 
+> Nohup :- Nohup is a command used to run a command or script in the background, allowing it to continue running even after the user has logged out or closed the terminal session.
+
+```bash
+nohup command &
+```
 
 
 
