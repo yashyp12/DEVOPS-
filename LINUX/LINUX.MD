@@ -1010,6 +1010,44 @@ command to add user (along with home directory)
 sudo adduser newuser
 ```
 
+
+# System level commands
+
+```bash
+uname (displays system information, including the kernel name, version, and architecture)
+
+uptime (displays how long the system has been running, along with the current time, number of users, and load averages)
+
+who (displays information about currently logged-in users, including their usernames, terminal sessions, and login times)
+
+whoami (displays the username of the current user)
+
+which (displays the path of the executable file for a given command)
+
+id (displays user and group information for the current user)
+
+```
+
+
+## User & Group Management Commands
+
+```bash
+sudo ( Super User DO - allows a permitted user to execute a command as the superuser or another user)
+
+useradd (creates a new user account)
+
+cd passwd (displays user account information, including usernames and encrypted passwords)
+
+
+
+
+
+
+
+
+
+
+
 # Opeating System Commands
 
 # uname 
@@ -1079,6 +1117,11 @@ diff file1.txt file2.txt (compares file1.txt and file2.txt and shows the differe
 ```bash
 nohup command &
 ```
+
+```bash
+vmstat (displays virtual memory statistics, including page faults, swaps, and memory usage)
+```
+
 
 
 
